@@ -27,9 +27,9 @@ A computational statistical mechanics project modeling a **degenerate relativist
 ### 1. Relativistic Degenerate Electron Gas ($T \to 0$)
 Introducing the dimensionless Fermi momentum $x = \dfrac{p_F}{m_e c}$, where $p_F = \hbar(3\pi^2 n_e)^{1/3}$, the electron number density and degeneracy pressure follow from Fermi–Dirac statistics:
 
-$$n_e(x) = \frac{m_e^3 c^3}{3\pi^2 \hbar^3}\, x^3$$
+$$n_e(x) = \frac{m_e^3 c^3}{3\pi^2 \hbar^3} x^3$$
 
-$$P(x) = \frac{m_e^4 c^5}{24\pi^2 \hbar^3}\left[ x(2x^2 - 3)\sqrt{1 + x^2} + 3\,\operatorname{arsinh}(x) \right]$$
+$$P(x) = \frac{m_e^4 c^5}{24\pi^2 \hbar^3}\left[ x(2x^2 - 3)\sqrt{1 + x^2} + 3\,\mathrm{arsinh}(x) \right]$$
 
 This single analytical equation of state smoothly bridges both physical limits:
 * **Non-relativistic limit ($x \ll 1$):** $P \propto n_e^{5/3}$, with effective polytropic index $\gamma = \dfrac{d \ln P}{d \ln n_e} = \dfrac{5}{3}$.
